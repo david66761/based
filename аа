@@ -1,0 +1,8 @@
+# 1. Добавляем файл в индекс (подготовить к коммиту)
+git add main.py
+
+# 2. Делаем коммит с сообщением
+git commit -m "Add main.py with basic script"
+
+# 3. Отправляем изменения в репозиторий на GitHub
+git push origin main
